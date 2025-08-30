@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>SGIP Application Assistant</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>SGIP Application Assistant</h1>
+    <p class="sub">Upload your plans & bills, enter the address, then generate your packet.</p>
+
+    <section class="card">
+      <h2>Step 1 — Upload</h2>
+      <form id="uploadForm">
+        <label>Project Address
+          <input type="text" name="address" placeholder="290 W 10th St, Pittsburg, CA 94565" required>
+        </label>
+        <label>Planset (PDF)
+          <input type="file" name="plans" accept="application/pdf" required>
+        </label>
+        <label>Utility Bills (PDF or images, multiple)
+          <input type="file" name="bills" multiple required>
+        </label>
+        <label>PVWatts PDF (optional)
+          <input type="file" name="pvwattsPdf" accept="application/pdf">
+        </label>
+        <button type="submit">Upload</button>
+      </form>
+      <pre id="uploadOut" class="mono small"></pre>
+    </section>
+
+    <section class="card">
+      <h2>Step 2 — Process & Generate</h2>
+      <form id="procForm">
+        <label>Storage TEPC (optional) <input type="number" step="0.01" name="storageTEPC" placeholder="87900"></label>
+        <label>Storage ITC % <input type="number" name="storageITC" value="30"></label>
+        <button type="submit">Process</button>
+      </form>
+      <div id="results"></div>
+    </section>
+
+    <section class="card">
+      <h2>Step 3 — Download All</h2>
+      <button id="zipBtn">Create ZIP</button>
+      <div id="zipOut"></div>
+    </section>
+
+    <footer>© SGIP Assistant</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

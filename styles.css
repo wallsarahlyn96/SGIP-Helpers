@@ -1,0 +1,13 @@
+body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background:#f7f7fb; color:#222; }
+.container { max-width: 900px; margin: 40px auto; padding: 0 16px; }
+h1 { margin: 0 0 8px; }
+.sub { color:#555; margin: 0 0 24px; }
+.card { background:white; border-radius: 10px; padding:16px 18px; margin:18px 0; box-shadow: 0 4px 16px rgba(0,0,0,0.05); }
+label { display:block; margin: 8px 0; }
+input[type="text"], input[type="number"] { width:100%; padding:8px; border:1px solid #ccc; border-radius:6px; }
+button { background:#4e73df; color:white; border:none; padding:10px 14px; border-radius:8px; cursor:pointer; }
+button:hover { background:#3f60c0; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.small { font-size: 12px; white-space: pre-wrap; }
+a { color:#4e73df; text-decoration: none; }
+a:hover { text-decoration: underline; }
